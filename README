@@ -1,0 +1,52 @@
+Trabajo de ChartJS - BifeConJuguito
+
+URL del proyecto: https://santiagoduarte.infinityfreeapp.com/ChartJS/formulario.php
+
+Descripción
+
+Hola profesor Carlitos,
+
+Este trabajo consiste en una página web que funciona como un formulario de votación. Los usuarios pueden seleccionar su combo favorito y visualizar los resultados en una gráfica interactiva generada con ChartJS.
+
+He incorporado lo siguiente:
+
+Formulario de selección de combos.
+
+Gráfica que muestra la cantidad de votos por cada opción.
+
+Imágenes para mejorar la presentación visual.
+
+Estilos CSS personalizados para una mejor experiencia de usuario.
+
+Conexión con la base de datos, que funciona correctamente para almacenar y recuperar los votos.
+
+Funcionalidades
+
+Selección de combo favorito mediante un formulario.
+
+Al enviar el formulario, el voto se registra en la base de datos.
+
+La gráfica se muestra al querer verlo para reflejar los resultados actuales.
+
+Interfaz visual amigable con imágenes y estilos personalizados.
+
+Tecnologías utilizadas
+
+HTML5
+
+CSS
+
+JavaScript
+
+ChartJS
+
+PHP
+
+MySQL
+
+Comentarios
+
+El proyecto está completamente funcional y listo para ser evaluado. Cualquier comentario o sugerencia será bien recibido.
+
+¡Saludos!
+Santiago Duarte
